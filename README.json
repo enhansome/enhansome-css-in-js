@@ -19,7 +19,7 @@
             "open_issues": 5,
             "owner": "styled-components",
             "repo": "styled-components",
-            "stars": 41039,
+            "stars": 41038,
             "topics": [
               "css",
               "css-in-js",
@@ -47,7 +47,7 @@
             "open_issues": 59,
             "owner": "callstack",
             "repo": "linaria",
-            "stars": 12351,
+            "stars": 12350,
             "topics": [
               "css",
               "css-in-js",
@@ -460,7 +460,7 @@
             "open_issues": 405,
             "owner": "emotion-js",
             "repo": "emotion",
-            "stars": 18032,
+            "stars": 18034,
             "topics": [
               "babel-plugin",
               "css",
@@ -600,7 +600,7 @@
             "open_issues": 5,
             "owner": "styled-components",
             "repo": "styled-components",
-            "stars": 41039,
+            "stars": 41038,
             "topics": [
               "css",
               "css-in-js",
@@ -933,7 +933,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:54:14.875Z",
+    "last_updated": "2026-11-29T08:44:00.709Z",
     "original_repository_info": {
       "archived": false,
       "description": " Awesome CSS in JS articles / tutorials / videos / benchmarks / comparision",
